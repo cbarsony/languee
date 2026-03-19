@@ -16,7 +16,7 @@
 ---
 
 ### 2. **Tokenization Module**
-- [ ] Implement a subword tokenizer (very basic BPE or WordPiece)
+- [x] Implement a subword tokenizer (very basic BPE or WordPiece)
 - [ ] Handle mapping between text ↔ tokens (encode/decode)
 - [ ] Maintain a token vocabulary (static file or generate during training)
 - [ ] Write unit tests for tokenization
