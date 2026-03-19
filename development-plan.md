@@ -11,7 +11,7 @@
 ### 1. **Project Setup**
 - [x] Initialize a Node project (`npm init`, TypeScript config)
 - [x] Set up basic file/folder structure
-- [ ] Implement a simple CLI or REPL for text input/output
+- [x] Implement a simple CLI or REPL for text input/output
 
 ---
 
